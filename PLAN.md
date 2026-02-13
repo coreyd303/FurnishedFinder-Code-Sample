@@ -63,11 +63,11 @@ src/
 
 ## Requirements Checklist
 
-- [ ] Swipe left to reveal 2 actions
-- [ ] Clamp drag distance
-- [ ] Snap open/closed on release (distance or velocity)
-- [ ] Only one row open at a time
-- [ ] Delete animates out (collapse + fade)
-- [ ] Scroll interaction feels normal (no fighting gestures)
-- [ ] 15 mock messages displayed
-- [ ] README with run instructions + improvement notes
+- [x] Swipe left to reveal 2 actions
+- [x] Clamp drag distance
+- [x] Snap open/closed on release (distance or velocity)
+- [x] Only one row open at a time
+- [x] Delete animates out (collapse + fade)
+- [x] Scroll interaction feels normal (no fighting gestures)
+- [x] 15 mock messages displayed
+- [x] README with run instructions + improvement notes
